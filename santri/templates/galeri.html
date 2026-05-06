@@ -1,0 +1,74 @@
+{% extends 'base.html' %}{% block title %}galeri{% endblock %}
+      <h1>{% block page_title %}Galeri Karya santri{% endblock %}</h1>
+      <h2>{% block subtitle %}Karya Pertama: Website Profil Pribadi{%endblock %}</h2>
+    {% block content %}
+    <main>
+      <section>
+        <h3 class="h">Karya Desain</h3>
+        <div class="galery">
+          <figure class="card">
+            <img
+              src="https://images.unsplash.com/photo-1698267703889-06c41f9acba5?q=80&w=1229&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="ini Gambar"
+            />
+            <figcaption>Rinjani</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              src="https://images.unsplash.com/photo-1518070588484-2b53926cba76?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="ini Gambar"
+            />
+            <figcaption>merapi</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              src="https://images.unsplash.com/photo-1637846959991-18e54d6e2035?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="ini Gambar"
+            />
+            <figcaption>everest</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              src="https://images.unsplash.com/photo-1625376114363-e20aa8d2d8e3?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="ini Gambar"
+            />
+            <figcaption>gunung kidul</figcaption>
+          </figure>
+          <figure class="card">
+            <img src="../../static/images/piagam.png" alt="ini Gambar" />
+            <figcaption>CERTIFICATE OF COMPLETION</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <br />
+    <main>
+      <section>
+        <h3 class="h">Karya Video</h3>
+        <div style="overflow-x: auto">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/hSIc3bU1B14?si=fDcKB1ExjbHG4lFG"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+          <h3 class="h">Murotal yg saya suka dengar</h3>
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/QMdiQn69mWw?si=qrB6ek_H5IZ5Mcql"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    {% endblock %}
+

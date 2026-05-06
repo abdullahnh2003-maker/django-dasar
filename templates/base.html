@@ -1,0 +1,32 @@
+{% load static %}
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}Website Santri{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+  </head>
+
+  <body>
+    <header>
+      <h1>{% block page_title %}Website Santri{% endblock %}</h1>
+      <h3>{% block subtitle %}Profil Digital{% endblock %}</h3>
+
+      <hr />
+
+      <nav>
+        <ul>
+          <li><a href="{% url 'index' %}">Beranda</a></li>
+          <li><a href="{% url 'biodata' %}">Biodata</a></li>
+          <li><a href="{% url 'jadwal' %}">Jadwal</a></li>
+          <li><a href="{% url 'galeri' %}">Galeri</a></li>
+          <li><a href="{% url 'feedback' %}">Feedback</a></li>
+        </ul>
+      </nav>
+
+      <hr />
+    </header>
+
+    <main>{% block content %} {% endblock %}</main>
+  </body>
+</html>

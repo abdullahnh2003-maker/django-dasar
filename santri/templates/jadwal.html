@@ -1,0 +1,52 @@
+{% extends 'base.html' %} {% block title %}jadwal{% endblock %}
+
+<h1>{% block page_title %}Jadwal Harian Santri{% endblock %}</h1>
+<h3>{% block subtitle %}Pekan ini: Materi HTML & CSS{%endblock %}</h3>
+{% block content %}
+<main>
+  <section>
+    <h3 class="h">Jadwal kegiatan Belajar</h3>
+    <div style="overflow-x: auto">
+      <table border="1">
+        <thead>
+          <tr>
+            <td colspan="2">Waktu</td>
+            <td rowspan="2">Hari</td>
+            <td rowspan="2">Kegiatan</td>
+          </tr>
+          <tr>
+            <td>Mulai</td>
+            <td>Selesai</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>08:00</td>
+            <td>10:00</td>
+            <td>Senin</td>
+            <td>Pelajaran Web Dasar (Teori HTML)</td>
+          </tr>
+          <tr>
+            <td>10:00</td>
+            <td>10:30</td>
+            <td>Senin</td>
+            <td>ISTIRAHAT (Snack & Shalat Dhuha)</td>
+          </tr>
+          <tr>
+            <td>14:00</td>
+            <td>16:00</td>
+            <td>Selasa</td>
+            <td>Pelajaran Web Dasar (Teori CSS & Box Model)</td>
+          </tr>
+          <tr>
+            <td>16:00</td>
+            <td>16:45</td>
+            <td>Selasa</td>
+            <td>Olahraga (Renang)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+{% endblock %}
